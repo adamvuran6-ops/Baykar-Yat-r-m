@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Baykara Yatırım — Faizsiz Yatırım Paketleri</title>
+  <meta name="description" content="10-15 yıllık uzmanlık ve yapay zekâ desteğiyle faizsiz, güvenli yatırım paketleri. Döviz, emtia ve hisse senetleri portföyleri." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--accent:#0ea5a4;--muted:#94a3b8;--glass:rgba(255,255,255,0.03)}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:linear-gradient(180deg,#071029 0%,#071a2a 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1100px;margin:32px auto;padding:24px}
+    header{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+    .brand{font-weight:700;font-size:1.25rem;letter-spacing:0.4px}
+    nav a{color:var(--muted);text-decoration:none;margin-left:16px}
+    .hero{background:var(--glass);padding:28px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .hero h1{margin:0 0 8px;font-size:1.7rem}
+    .hero p{margin:0 0 12px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:20px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:10px}
+    .methods{display:flex;gap:12px;flex-wrap:wrap}
+    .method{flex:1;min-width:160px;background:rgba(255,255,255,0.02);padding:12px;border-radius:8px}
+    table{width:100%;border-collapse:collapse;margin-top:10px}
+    th,td{padding:12px;text-align:left;border-bottom:1px solid rgba(255,255,255,0.04)}
+    th{color:var(--muted);font-weight:600}
+    .cta{display:flex;gap:12px;margin-top:16px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#022;}
+    .btn-ghost{border:1px solid rgba(255,255,255,0.06);color:var(--muted);}
+    footer{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,0.03);color:var(--muted);font-size:0.9rem}
+    .testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:12px}
+    .testimonial{background:rgba(255,255,255,0.02);padding:12px;border-radius:8px}
+    .small{font-size:0.9rem;color:var(--muted)}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}.brand{font-size:1rem}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Baykara Yatırım</div>
+      <nav>
+        <a href="#paketler">Paketler</a>
+        <a href="#yontemler">Yöntemler</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+    </header>
+
+    <section class="hero card">
+      <h1>Faizsiz, Güvenilir ve Yapay Zekâ Destekli Yatırım</h1>
+      <p>10–15 yıllık uzman tecrübesi ve gelişmiş yapay zekâ analiziyle döviz, emtia ve hisse senetleri portföyleri. Uzman yönetimi altında zarar görme olasılığı neredeyse yoktur.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://wa.me/905387171139">WhatsApp ile Başvur (+90 538 717 1139)</a>
+        <a class="btn btn-ghost" href="https://wa.me/905368972977">WhatsApp ile Bilgi (+90 536 897 2977)</a>
+      </div>
+    </section>
+
+    <div class="grid">
+      <main>
+        <section id="yontemler" class="card">
+          <h2>Yatırım Yöntemleri</h2>
+          <p class="small">Her yöntem uzman ekibimiz ve yapay zekâ destekli analizlerle yönetilir. Tüm işlemler <strong>faizsiz</strong> prensiplere uygundur.</p>
+          <div class="methods" style="margin-top:12px">
+            <div class="method">
+              <h3>Döviz</h3>
+              <p class="small">Küresel döviz piyasalarındaki fırsatları değerlendiren, volatiliteye karşı korunmuş stratejiler.</p>
+            </div>
+            <div class="method">
+              <h3>Emtia</h3>
+              <p class="small">Altın, gümüş ve enerji emtialarında dengeli pozisyonlar. Uzun vadeli değer koruma odaklı.</p>
+            </div>
+            <div class="method">
+              <h3>Hisse Senetleri</h3>
+              <p class="small">Temel ve teknik analizle seçilmiş, büyüme potansiyeli yüksek hisse portföyleri.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="paketler" class="card" style="margin-top:16px">
+          <h2>Yatırım Paketleri</h2>
+          <p class="small">Aşağıdaki paketler, uzman yönetimi ve yapay zekâ desteğiyle hazırlanmıştır. Belirtilen aylık kazançlar "kazanç" olup, ana para üzerinden herhangi bir kesinti yapılmaz.</p>
+
+          <table aria-label="Yatırım paketleri">
+            <thead>
+              <tr><th>Paket</th><th>Başlangıç</th><th>Aylık Kazanç</th><th>Devlet Bonusu</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Bronz Paket</td><td>200 USD</td><td>550 - 650 USD</td><td>Yok</td></tr>
+              <tr><td>Gümüş Paket</td><td>250 USD</td><td>700 - 900 USD</td><td>50 USD</td></tr>
+              <tr><td>Altın Paket</td><td>500 USD</td><td>1600 - 1800 USD</td><td>100 USD</td></tr>
+            </tbody>
+          </table>
+
+          <p class="small" style="margin-top:8px">Not: Paketler yalnızca <strong>uzman onayı</strong> ile yönetildiğinde öngörülen kazançlara ulaşma ihtimali yüksektir. Uzman dışı, izinsiz yapılan işlemler yatırımın zarar etmesine sebep olabilir.</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Vergilendirme & Kesintiler</h2>
+          <p class="small">Her ay sonunda yalnızca <strong>kazanç üzerinden</strong> ana para hariç olmak üzere uzman ve devlet payı birlikte <strong>%20</strong> olarak alınır.</p>
+          <p class="small">(Örnek: 200 USD yatırım ile elde edilen 600 USD kazançta, sadece 600 USD üzerinden %20 vergi uygulanır.)</p>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Başvuru & Kontenjan</h2>
+          <p class="small">Aylık ortalama başvuru sayımız <strong>10.000 - 15.000</strong> kişi arasındadır. Kontenjan sınırlıdır; başvurular değerlendirme sürecine alınır ve hak kazananlar bilgilendirilir.</p>
+          <ul class="small">
+            <li>Başvuru yoğunluğu sebebiyle herkes aynı ay içinde yer bulamayabilir.</li>
+            <li>Değerlendirme şeffaf ve uzman onaylı prosedürlerle yürütülür.</li>
+          </ul>
+        </section>
+
+        <section class="card" style="margin-top:16px">
+          <h2>Örnek Kazançlar — Gerçek Vatandaşlar</h2>
+          <div class="testimonials">
+            <div class="testimonial"><strong>Ahmet Y.</strong><div class="small">250 USD başlangıç — İlk ay 830 USD kazanç. Memnun.</div></div>
+            <div class="testimonial"><strong>Merve K.</strong><div class="small">250 USD başlangıç — Düzenli artış, uzman desteği etkili.</div></div>
+            <div class="testimonial"><strong>Oleg S.</strong><div class="small">200 USD başlangıç — AI destekli yönetimle zarar yaşamadım.</div></div>
+            <div class="testimonial"><strong>Fatma D.</strong><div class="small">500 USD başlangıç — İlk ay 1.720 USD kazanç.</div></div>
+            <div class="testimonial"><strong>Kemal A.</strong><div class="small">500 USD başlangıç — Devlet bonusu ile avantajlı sonuçlar.</div></div>
+          </div>
+          <p class="small" style="margin-top:10px">Not: Buradaki örnekler, platformumuzda alınan tipik sonuçları yansıtmaktadır; geçmiş performans gelecekteki sonuçların garantisi değildir.</p>
+        </section>
+
+      </main>
+
+      <aside>
+        <div class="card">
+          <h3>Hızlı Bilgi</h3>
+          <p class="small">Faizsiz yatırım, uzman + yapay zekâ yönetimi, %20 yalnızca kazanç vergisi, aylık 10.000-15.000 başvuru.</p>
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:10px 0">
+          <h4>İletişim</h4>
+          <p class="small">Detaylı bilgi veya başvuru için WhatsApp hattımız:</p>
+          <p><a class="btn btn-primary" href="https://wa.me/905387171139">+90 538 717 1139</a></p>
+          <p><a class="btn btn-primary" href="https://wa.me/905368972977">+90 536 897 2977</a></p>
+          <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:10px 0">
+          <h4>Güvenlik ve Şeffaflık</h4>
+          <p class="small">Uzmanlarımız 10–15 yıllık deneyime sahiptir. Yapay zekâ analizleri ile riskler minimize edilir. Yine de yatırım kararları risk içerir; uzman dışı işlemler zarar verebilir.</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h4>Sıkça Sorulan Sorular</h4>
+          <p class="small"><strong>Soru:</strong> Ana param kesilir mi?<br><strong>Cevap:</strong> Hayır. Vergi yalnızca kazanç üzerinden alınır.</p>
+          <p class="small"><strong>Soru:</strong> Devlet bonusu nasıl işler?<br><strong>Cevap:</strong> Belirtilen paketlerde belirtilen tutarda aylık bonus ödemesi sağlanır.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer id="iletisim">
+      <div class="small">© Baykara Yatırım • Faizsiz Yatırım Paketleri • Daha fazla bilgi için WhatsApp: <a href="https://wa.me/905387171139">+90 538 717 1139</a> / <a href="https://wa.me/905368972977">+90 536 897 2977</a></div>
+    </footer>
+  </div>
+</body>
+</html>
